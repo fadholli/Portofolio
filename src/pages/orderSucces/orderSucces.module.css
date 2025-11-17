@@ -1,0 +1,35 @@
+* {
+     margin: 0;
+}
+.wrappingAll {
+     margin-top: 200px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+}
+.circle {
+     width: 100px;
+     height: 100px;
+     background-color: #247BA0;
+     border-radius: 100px;
+     box-shadow: 0px 12px 20px rgba(233, 75, 100, 0.2);
+}
+.wrappingImage {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     width: 100px;
+     height: 100px;
+}
+.headerSucces {
+     font-family: 'interMedium';
+     font-size: 24px;
+     margin: 20px 0;
+     color: #000000;
+}
+.descriptionSucces {
+     font-family: 'interRegular';
+     font-size: 16px;
+     color: #757575;
+}

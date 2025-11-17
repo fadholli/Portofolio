@@ -1,0 +1,180 @@
+* {
+     margin: 0;
+}
+.containerMenu {
+     padding: 10px 13px;
+}
+.containerMenuMerchant {
+     margin: 20px 0;
+}
+.nameMerchant {
+     font-family: 'fontSemi';
+     font-size: 22px;
+     color: #444444;
+}
+.nameFood {
+     font-family: 'fontMedium';
+     font-size: 12px;
+     margin: 5px 0;
+     color: #B5B5B5;
+}
+.location {
+     font-family: 'fontMedium';
+     font-size: 14px;
+     color: #444444;
+}
+.toMaps {
+     font-family: 'fontMedium';
+     font-size: 12px;
+     color: #247BA0;
+}
+.commonInfo {
+     display: flex;
+     justify-content: space-evenly;
+     width: 100%;
+}
+.headerMenuMerchantTop {
+     width: 100%;
+}
+.headerMenuMerchantTop > h5 {
+     font-family: 'fontSemi';
+     font-size: 16px;
+     color: #444444;
+}
+.editCatagori {
+     font-family: 'fontMedium';
+     font-size: 12px;
+     color: #247BA0;
+}
+.menuMerchantRight {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+.menuMerchantRight > p {
+     font-family: 'fontRegular';
+     font-size: 12px;
+     color: #B5B5B5;
+}
+.dropDownMenu {
+     margin: 0 10px;
+     width: 12px;
+}
+
+.priceDetail {
+     justify-content: flex-start;
+     font-family: 'interSemiBold';
+     font-size: 11px;
+     color: #333333;
+     margin: 10px 0;
+}
+.textLine {
+     margin-left: 15px;
+     text-decoration: line-through;
+     font-family: 'interSemiBold';
+     color: #CCCCCC;
+}
+.boxNote {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-top: 15px;
+}
+.boxNote > h2 {
+     font-family: 'interSemiBold';
+     font-size: 18px;
+     color: #333333;
+}
+.rectangel {
+     height: 3px;
+}
+.union {
+     height: 15px;
+}
+.containerCatagori {
+     padding-bottom: 80px;
+}
+.boxCatagoriFood {
+     width: 100%;
+     height: 69px;
+     margin: 10px 0;
+     border-radius: 10px;
+     background-color: #ffff;
+     box-shadow: 0px 4px 20px rgb(110 33 92 / 12%);
+}
+.valueCatagori {
+     padding: 10px 12px;
+     border-radius: 10px;
+}
+.catagoriTop {
+     display: flex;
+     justify-content: space-between;
+     align-items: center; 
+}
+.catagoriTop > p {
+     font-family: 'fontSemi';
+     font-size: 16px;
+     color: #444444;
+}
+.catagoriTopRight {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     height: 9px;
+     width: 110px;
+     font-family: 'fontMedium';
+     font-size: 13px;
+     color: #B5B5B5;
+}
+.catagoriTopRight > img {
+     height: 8px;
+}
+.textCatagori {
+     font-family: 'fontMedium';
+     font-size: 12px;
+     color: #247BA0;
+     margin-top: 5px;
+}
+.itemFood {
+     position: fixed;
+     bottom: 20px;
+     width: 93%;
+     height: 62px;
+     border-radius: 10px;
+     background-color: #247BA0;
+}
+.containerItem {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 15px;
+}
+.valueRight {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     width: 130px;
+}
+.nameFoodItem {
+     font-family: 'interSemiBold';
+     font-size: 12px;
+     color: #fff;
+}
+.totalItem {
+     font-family: 'interSemiBold';
+     font-size: 17px;
+     color: #fff;
+
+}
+.circleItem {
+     display:flex;
+     justify-content: center;
+     align-items: center;
+     width: 30px;
+     height: 30px;
+     border-radius: 100%;
+     background-color: #ffff;
+}
+.circleItem > img {
+     width: 9px;
+}

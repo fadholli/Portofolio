@@ -1,0 +1,264 @@
+.wrappingFixsed {
+     position: fixed;
+     width: 100%;
+     top: 0;
+     background-color: #fff;
+}
+.headerDetail {
+     display: flex;
+     align-items: center;
+     margin-top: 25px;
+}
+.buttonBack {
+     background: transparent;
+     border: none;
+     margin: 0 20px;
+}
+.buttonBack > img {
+     width: 10px;
+}
+.headerRight > a {
+     font-family: 'interRegular';
+     font-size: 16px;
+     color: #333333;
+}
+.headerRight > p {
+     font-family: 'interRegular';
+     font-size: 12px;
+     color: #9F9F9F;
+}
+.lineHeaderDetail {
+     width: 100%;
+     height: 7px;
+     margin-top: 15px;
+     background-color: #F2F2F2;
+}
+.lineBottom {
+     width: 100%;
+     height: 2px;
+     margin-top: 15px;
+     background-color: #F2F2F2;
+}
+.sectionItemMenu {
+     padding-top: 80px;
+     margin-bottom: 25px;
+}
+.headerBeginning {
+     font-family: 'interMedium';
+     font-size: 16px;
+     margin: 12px 15px;
+}
+.itemLine {
+     width: 100%;
+     height: 2px;
+     background-color: #F2F2F2;
+}
+.wrappingValueItem {
+     padding: 0 15px;
+     margin-top: 15px;
+}
+.valueItem {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+.valueLift {
+     display: flex;
+     flex-direction: column;
+}
+.valueReht {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+.valueReht > p {
+     font-family: 'fontMedium';
+     margin: 0 10px;
+}
+.circleMin {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     width: 24px;
+     height: 24px;
+     border-radius: 20px;
+     border: 2px solid #EEEEEE;
+}
+.circleMin > img {
+     width: 15px;
+}
+.valueLift > p {
+     font-family: 'interMedium';
+     font-size: 16px;
+}
+.itemLeftBottom {
+     display: flex;
+     font-family: 'interRegular';
+     font-size: 12px;
+     margin: 10px 0;
+}
+.lineThrough {
+     text-decoration: line-through;
+     margin: 0 10px;
+     color: #9F9F9F;
+}
+.note {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     width: 55px;
+     height: 23px;
+     font-family: 'interRegular';
+     font-size: 12px;
+     color: #333333;
+     border: 2px solid #EEEEEE;
+     border-radius: 20px;
+     background: none;
+}
+.sectionInformation {
+     margin-bottom: 25px;
+}
+.wrappingInputCostemer {
+     display: flex;
+     flex-direction: column;
+     overflow: hidden;
+     padding: 0 30px;
+}
+.labelNameCostemer {
+     font-family: 'fontMedium';
+     font-size: 12px;
+     margin: 10px 0;
+     color: #444444;
+}
+.inputCostemer {
+     width: 90%;
+     height: 40px;
+     padding: 0 10px;
+     font-size: 13px;
+     color: #9F9F9F;
+     border-radius: 5px;
+     border: 1px solid #c4c2c2;
+     outline: none;
+}
+/* ========= */
+.wrappingLocation {
+     padding: 0 15px;
+     overflow: hidden;
+}
+.locationTop {
+     display: flex;
+     margin-top: 25px;
+     font-family: 'interRegular';
+     font-size: 12px;
+     color: #333333;
+}
+.locationLift {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     width: 135px;
+     height: 25px;
+     border-radius: 15px;
+     border: 2px solid #EEEEEE;
+}
+.locationReiht {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     width: 70px;
+     height: 25px;
+     margin: 0 10px;
+     border-radius: 15px;
+     border: 2px solid #EEEEEE;
+}
+.userLocation {
+     display: flex;
+     align-items: center;
+     width: 100%;
+     height: 50px;
+     margin: 15px 0;
+     border-radius: 5px;
+     color: #247BA0;
+     background: rgba(36, 123, 160, 0.1);
+}
+.userLocation > p {
+     font-family: 'interRegular';
+     font-size: 12px;
+     padding-left: 10px;
+}
+.nameDriver {
+     width: 100%;
+     height: 50px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-family: 'interRegular';
+     margin-bottom: 15px;
+     border-radius: 5px;
+     background-color: #f5f5f56e;
+     border: 1px solid #cecece;
+}
+.wrappingName {
+     width: 93%;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+}
+.nameDriver > p {
+     font: 16px;
+     color: #333333;
+}
+.buttonDriver {
+     width: 80px;
+     height: 30px;
+     font-size: 13px;
+     color: #ffff;
+     border-radius: 15px;
+     border: none;
+     background-color: #247BA0;
+}
+/* ====sectionSummary==== */
+.wrappingSummary {
+     padding: 0 15px;
+     padding-bottom: 70px;
+}
+.valueSummary {
+     font-family: 'interRegular';
+     font-size: 15px;
+     margin-top: 15px;
+     display: flex;
+     justify-content: space-between;
+}
+.valueSummaryBottom {
+     display: flex;
+     justify-content: space-between;
+     margin: 15px 0 30px 0;
+     font-family: 'interMedium';
+}
+.summaryRight {
+     display: flex;
+}
+.summaryLine {
+     text-decoration: line-through;
+     margin: 0 10px;
+     color: #9F9F9F;
+}
+.summaryBottom {
+     position: fixed;
+     display: flex;
+     justify-content: center;
+     bottom: 0;
+     width: 100%;
+     padding: 10px 0;
+     background-color: #fff;
+}
+.buttonSummary {
+     width: 90%;
+     height: 42px;
+     font-family: 'interMedium';
+     font-size: 15px;
+     color: #ffff;
+     background-color: #247BA0;
+     border: none;
+     border-radius: 30px;
+}

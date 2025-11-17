@@ -1,0 +1,100 @@
+@font-face {
+    font-family: 'fontMedium';
+    src: url(../src/assets/font/Poppins/Poppins-Medium.ttf);
+}
+@font-face {
+    font-family: 'fontRegular';
+    src: url(../src/assets/font/Poppins/Poppins-Regular.ttf);
+}
+@font-face {
+    font-family: 'fontBold';
+    src: url(../src/assets/font/Poppins/Poppins-Bold.ttf);
+}
+@font-face {
+    font-family: 'fontSemi';
+    src: url(../src/assets/font/Poppins/Poppins-SemiBold.ttf);
+}
+@font-face {
+    font-family: 'interRegular';
+    src: url(../src/assets/font/Inter/Inter-Regular.ttf);
+}
+@font-face {
+    font-family: 'interMedium';
+    src: url(../src/assets/font/Inter/Inter-Medium.ttf);
+}
+@font-face {
+    font-family: 'interBold';
+    src: url(../src/assets/font/Inter/Inter-Bold.ttf);
+}
+@font-face {
+    font-family: 'interSemiBold';
+    src: url(../src/assets/font/Inter/Inter-SemiBold.ttf);
+}
+body {
+    margin: 0;
+}
+h5 {
+    margin: 0;
+}
+h6 {
+    margin: 0;
+}
+h4 {
+    margin: 0;
+}
+a {
+    margin: 0;
+}
+p {
+    margin: 0;
+}
+.fontPropins16 {
+    font-family: 'fontSemi';
+    font-size: 16px;
+    color: #444444;
+}
+.flex {
+    display: flex;
+}
+.flexItemCenter {
+    display: flex;
+    align-items: center;
+}
+.flexSpaceBetween {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.textPropins12 {
+    font-family: 'fontSemi';
+    font-size: 12px;
+    color: #333333;
+}
+.textPropins10 {
+    font-family: 'fontMedium';
+    font-size: 10px;
+    color: #333333;
+}
+
+
+/* purgecss start ignore */
+.truncate {
+    overflow: hidden;
+  }
+  .truncate:hover {
+    outline: 2px dotted #FFFFFF99;
+  }
+  .truncate::after {
+    content: "...";
+    height: 2ch;
+    pointer-events: none;
+    transition: 0.2s;
+  }
+  .line-clamp {
+      overflow: hidden;
+    width: 140px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;  
+  }
+/* purgecss end ignore */
